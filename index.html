@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Watch showroom</title>
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: #000;
+      color: #fff;
+      font: 18px sans-serif;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    #overlay {
+      position: fixed;
+      inset: 0;
+      display: grid;
+      place-content: center;
+      text-align: center;
+      line-height: 2;
+      background: rgba(0, 0, 0, 0.6);
+      cursor: pointer;
+    }
+
+    #cross {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      width: 6px;
+      height: 6px;
+      margin: -3px;
+      border-radius: 50%;
+      background: #fff;
+    }
+
+    #prompt {
+      position: fixed;
+      bottom: 40px;
+      width: 100%;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div id="overlay">
+    Click to enter<br>
+    <small>W A S D to walk · mouse to look · Esc to pause</small>
+  </div>
+  <div id="cross" hidden></div>
+  <div id="prompt" hidden></div>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
